@@ -1,0 +1,1 @@
+export const URL = "https://rare-zebras-give.loca.lt"

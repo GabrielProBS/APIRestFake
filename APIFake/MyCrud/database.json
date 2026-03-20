@@ -1,0 +1,5 @@
+{
+    "people": [
+        {"id": 1, "firstName": "Gabriel", "lastName": "Rodrigues", "email": "gabrielrodrigues@email.com.br"}
+    ]
+}
