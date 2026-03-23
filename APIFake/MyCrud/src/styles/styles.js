@@ -37,4 +37,8 @@ export default StyleSheet.create({
         borderRadius: 5
     },
 
+    phone: {
+        fontSize: 14
+    },
+
 });

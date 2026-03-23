@@ -1,5 +1,5 @@
 {
     "people": [
-        {"id": 1, "firstName": "Gabriel", "lastName": "Rodrigues", "email": "gabrielrodrigues@email.com.br"}
+        {"id": 1, "firstName": "Gabriel", "lastName": "Rodrigues", "email": "gabrielrodrigues@email.com.br", "phone": "+55 12 3456-78901"}
     ]
 }
