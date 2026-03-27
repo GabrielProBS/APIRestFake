@@ -12,9 +12,7 @@ export default function HomeScreen({ navigation }) {
 
     // Função para carregar dados
     async function loadPeople(){
-
         const data = await getPeople();
-
         setPeople(data);
     }
 
@@ -36,7 +34,6 @@ export default function HomeScreen({ navigation }) {
             <FlatList
                 data={people}
                 keyExtractor={(item)=> item.id.toString()}
-
                 renderItem={({item})=>(
                     <CardPerson
                         item={item}
