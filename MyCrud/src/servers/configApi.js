@@ -1,1 +1,1 @@
-export const URL = "https://big-onions-chew.loca.lt"
+export const URL = "https://fair-parts-stop.loca.lt"

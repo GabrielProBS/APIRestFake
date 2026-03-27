@@ -50,6 +50,5 @@
         {"id": 48, "firstName": "Monique", "lastName": "Farias", "email": "moniquefarias@email.com.br", "phone": "+55 25 9123-45673"},
         {"id": 49, "firstName": "Clara", "lastName": "Soares", "email": "clarasoares@email.com.br", "phone": "+55 26 9987-65437"},
         {"id": 50, "firstName": "Márcia", "lastName": "Guimarães", "email": "marciaguimaraes@email.com.br", "phone": "+55 27 9345-67901"}
-
     ]
 }
