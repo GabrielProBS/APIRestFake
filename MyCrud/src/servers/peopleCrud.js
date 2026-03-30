@@ -1,4 +1,4 @@
-import { API_URL } from "./configApi";
+import { URL } from "./configApi";
 
 /*
 Função para buscar todas as pessoas
@@ -6,7 +6,7 @@ Função para buscar todas as pessoas
 export async function getPeople() {
 
     // realiza requisição GET
-    const response = await fetch(`${API_URL}/people`);
+    const response = await fetch(`${URL}/people`);
 
     // converte resposta para JSON
     const data = await response.json();
@@ -20,7 +20,7 @@ Função para criar nova pessoa
 */
 export async function createPerson(person) {
 
-    const response = await fetch(`${API_URL}/people`, {
+    const response = await fetch(`${URL}/people`, {
         method: "POST", // método HTTP
         headers: {
             "Content-Type": "application/json"
@@ -36,7 +36,7 @@ Função para atualizar pessoa
 */
 export async function updatePerson(id, person) {
 
-    const response = await fetch(`${API_URL}/people/${id}`, {
+    const response = await fetch(`${URL}/people/${id}`, {
         method: "PUT",
         headers: {
             "Content-Type": "application/json"
@@ -52,7 +52,7 @@ Função para deletar pessoa
 */
 export async function deletePerson(id) {
 
-    fetch(`${API_URL}/people/${id}`, {
+    fetch(`${URL}/people/${id}`, {
         method: "DELETE"
     });
 }

@@ -81,7 +81,7 @@ function CardPerson({item, navigation, refresh}){
                     title="Deletar"
                     onPress={async ()=>{
                         await deletePerson(item.id);
-                        refresh();
+                        refresh(loadPeople());
                     }}
                 />
 

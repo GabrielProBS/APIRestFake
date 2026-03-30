@@ -1,1 +1,1 @@
-export const URL = "https://fair-parts-stop.loca.lt"
+export const URL = "http://localhost:3000"

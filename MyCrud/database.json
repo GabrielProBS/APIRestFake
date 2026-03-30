@@ -1,54 +1,320 @@
 {
-    "people": [
-        {"id": 1, "firstName": "Gabriel", "lastName": "Rodrigues", "email": "gabrielrodrigues@email.com.br", "phone": "+55 12 3456-78901"},   
-        {"id": 2, "firstName": "Mariana", "lastName": "Silva", "email": "marianasilva@email.com.br", "phone": "+55 11 9876-54321"},
-        {"id": 3, "firstName": "Lucas", "lastName": "Almeida", "email": "lucasalmeida@email.com.br", "phone": "+55 21 9123-45678"},
-        {"id": 4, "firstName": "Fernanda", "lastName": "Costa", "email": "fernandacosta@email.com.br", "phone": "+55 31 9987-65432"},
-        {"id": 5, "firstName": "Rafael", "lastName": "Souza", "email": "rafaelsouza@email.com.br", "phone": "+55 41 9345-67890"},
-        {"id": 6, "firstName": "Beatriz", "lastName": "Oliveira", "email": "beatrizoliveira@email.com.br", "phone": "+55 51 9765-43210"},
-        {"id": 7, "firstName": "João", "lastName": "Pereira", "email": "joaopereira@email.com.br", "phone": "+55 61 9456-78901"},
-        {"id": 8, "firstName": "Camila", "lastName": "Mendes", "email": "camilamendes@email.com.br", "phone": "+55 71 9234-56789"},
-        {"id": 9, "firstName": "Thiago", "lastName": "Martins", "email": "thiagomartins@email.com.br", "phone": "+55 81 9345-67891"},
-        {"id": 10, "firstName": "Patrícia", "lastName": "Ferreira", "email": "patriciaferreira@email.com.br", "phone": "+55 91 9876-54322"},
-        {"id": 11, "firstName": "Rodrigo", "lastName": "Gomes", "email": "rodrigogomes@email.com.br", "phone": "+55 85 9123-45679"},
-        {"id": 12, "firstName": "Carolina", "lastName": "Dias", "email": "carolinadias@email.com.br", "phone": "+55 95 9987-65433"},
-        {"id": 13, "firstName": "Felipe", "lastName": "Barbosa", "email": "felipebarbosa@email.com.br", "phone": "+55 62 9345-67892"},
-        {"id": 14, "firstName": "Aline", "lastName": "Rocha", "email": "alinerocha@email.com.br", "phone": "+55 63 9765-43211"},
-        {"id": 15, "firstName": "Daniel", "lastName": "Carvalho", "email": "danielcarvalho@email.com.br", "phone": "+55 64 9456-78902"},
-        {"id": 16, "firstName": "Juliana", "lastName": "Santana", "email": "julianasantana@email.com.br", "phone": "+55 65 9234-56780"},
-        {"id": 17, "firstName": "Eduardo", "lastName": "Monteiro", "email": "eduardomonteiro@email.com.br", "phone": "+55 66 9345-67893"},
-        {"id": 18, "firstName": "Larissa", "lastName": "Ribeiro", "email": "larissaribeiro@email.com.br", "phone": "+55 67 9876-54323"},
-        {"id": 19, "firstName": "Marcelo", "lastName": "Teixeira", "email": "marceloteixeira@email.com.br", "phone": "+55 68 9123-45670"},
-        {"id": 20, "firstName": "Tatiane", "lastName": "Araújo", "email": "tatianearaujo@email.com.br", "phone": "+55 69 9987-65434"},
-        {"id": 21, "firstName": "André", "lastName": "Nascimento", "email": "andrenascimento@email.com.br", "phone": "+55 82 9345-67894"},
-        {"id": 22, "firstName": "Vanessa", "lastName": "Lima", "email": "vanessalima@email.com.br", "phone": "+55 83 9765-43212"},
-        {"id": 23, "firstName": "Bruno", "lastName": "Vieira", "email": "brunovieira@email.com.br", "phone": "+55 84 9456-78903"},
-        {"id": 24, "firstName": "Débora", "lastName": "Cunha", "email": "deboracunha@email.com.br", "phone": "+55 86 9234-56781"},
-        {"id": 25, "firstName": "Gustavo", "lastName": "Batista", "email": "gustavobatista@email.com.br", "phone": "+55 87 9345-67895"},
-        {"id": 26, "firstName": "Isabela", "lastName": "Campos", "email": "isabelacampos@email.com.br", "phone": "+55 88 9876-54324"},
-        {"id": 27, "firstName": "Leonardo", "lastName": "Rezende", "email": "leonardorezende@email.com.br", "phone": "+55 89 9123-45671"},
-        {"id": 28, "firstName": "Paula", "lastName": "Barros", "email": "paulabarros@email.com.br", "phone": "+55 92 9987-65435"},
-        {"id": 29, "firstName": "Ricardo", "lastName": "Moraes", "email": "ricardomoraes@email.com.br", "phone": "+55 93 9345-67896"},
-        {"id": 30, "firstName": "Sabrina", "lastName": "Peixoto", "email": "sabrinapeixoto@email.com.br", "phone": "+55 94 9765-43213"},
-        {"id": 31, "firstName": "Antônio", "lastName": "Figueiredo", "email": "antoniofigueiredo@email.com.br", "phone": "+55 96 9456-78904"},
-        {"id": 32, "firstName": "Renata", "lastName": "Correia", "email": "renatacorreia@email.com.br", "phone": "+55 97 9234-56782"},
-        {"id": 33, "firstName": "Diego", "lastName": "Machado", "email": "diegomachado@email.com.br", "phone": "+55 98 9345-67897"},
-        {"id": 34, "firstName": "Priscila", "lastName": "Ramos", "email": "priscilaramos@email.com.br", "phone": "+55 99 9876-54325"},
-        {"id": 35, "firstName": "Alexandre", "lastName": "Pinto", "email": "alexandrepinto@email.com.br", "phone": "+55 12 9123-45672"},
-        {"id": 36, "firstName": "Simone", "lastName": "Cardoso", "email": "simonecardoso@email.com.br", "phone": "+55 13 9987-65436"},
-        {"id": 37, "firstName": "Maurício", "lastName": "Sales", "email": "mauriciosales@email.com.br", "phone": "+55 14 9345-67898"},
-        {"id": 38, "firstName": "Elaine", "lastName": "Pacheco", "email": "elainepacheco@email.com.br", "phone": "+55 15 9765-43214"},
-        {"id": 39, "firstName": "Pedro", "lastName": "Assis", "email": "pedroassis@email.com.br", "phone": "+55 16 9456-78905"},
-        {"id": 40, "firstName": "Michele", "lastName": "Tavares", "email": "micheletavares@email.com.br", "phone": "+55 17 9234-56783"},
-        {"id": 41, "firstName": "Cláudio", "lastName": "Fonseca", "email": "claudiofonseca@email.com.br", "phone": "+55 18 9345-67899"},
-        {"id": 42, "firstName": "Adriana", "lastName": "Borges", "email": "adrianaborges@email.com.br", "phone": "+55 19 1999-99999"},
-        {"id": 43, "firstName": "Fábio", "lastName": "Alvarenga", "email": "fabioalvarenga@email.com.br", "phone": "+55 19 9765-43215"},
-        {"id": 44, "firstName": "Cristina", "lastName": "Moura", "email": "cristinamoura@email.com.br", "phone": "+55 21 9456-78906"},
-        {"id": 45, "firstName": "Henrique", "lastName": "Prado", "email": "henriqueprado@email.com.br", "phone": "+55 22 9234-56784"},
-        {"id": 46, "firstName": "Letícia", "lastName": "Neves", "email": "leticianeves@email.com.br", "phone": "+55 23 9345-67900"},
-        {"id": 47, "firstName": "Sérgio", "lastName": "Amaral", "email": "sergioamaral@email.com.br", "phone": "+55 24 9876-54326"},
-        {"id": 48, "firstName": "Monique", "lastName": "Farias", "email": "moniquefarias@email.com.br", "phone": "+55 25 9123-45673"},
-        {"id": 49, "firstName": "Clara", "lastName": "Soares", "email": "clarasoares@email.com.br", "phone": "+55 26 9987-65437"},
-        {"id": 50, "firstName": "Márcia", "lastName": "Guimarães", "email": "marciaguimaraes@email.com.br", "phone": "+55 27 9345-67901"}
-    ]
+  "people": [
+    {
+      "id": "1",
+      "firstName": "Gabriel",
+      "lastName": "Rodrigues",
+      "email": "gabrielrodrigues@email.com.br",
+      "phone": "+55 12 3456-78901"
+    },
+    {
+      "id": "7",
+      "firstName": "João",
+      "lastName": "Pereira",
+      "email": "joaopereira@email.com.br",
+      "phone": "+55 61 9456-78901"
+    },
+    {
+      "id": "8",
+      "firstName": "Camila",
+      "lastName": "Mendes",
+      "email": "camilamendes@email.com.br",
+      "phone": "+55 71 9234-56789"
+    },
+    {
+      "id": "9",
+      "firstName": "Thiago",
+      "lastName": "Martins",
+      "email": "thiagomartins@email.com.br",
+      "phone": "+55 81 9345-67891"
+    },
+    {
+      "id": "10",
+      "firstName": "Patrícia",
+      "lastName": "Ferreira",
+      "email": "patriciaferreira@email.com.br",
+      "phone": "+55 91 9876-54322"
+    },
+    {
+      "id": "11",
+      "firstName": "Rodrigo",
+      "lastName": "Gomes",
+      "email": "rodrigogomes@email.com.br",
+      "phone": "+55 85 9123-45679"
+    },
+    {
+      "id": "12",
+      "firstName": "Carolina",
+      "lastName": "Dias",
+      "email": "carolinadias@email.com.br",
+      "phone": "+55 95 9987-65433"
+    },
+    {
+      "id": "13",
+      "firstName": "Felipe",
+      "lastName": "Barbosa",
+      "email": "felipebarbosa@email.com.br",
+      "phone": "+55 62 9345-67892"
+    },
+    {
+      "id": "14",
+      "firstName": "Aline",
+      "lastName": "Rocha",
+      "email": "alinerocha@email.com.br",
+      "phone": "+55 63 9765-43211"
+    },
+    {
+      "id": "15",
+      "firstName": "Daniel",
+      "lastName": "Carvalho",
+      "email": "danielcarvalho@email.com.br",
+      "phone": "+55 64 9456-78902"
+    },
+    {
+      "id": "16",
+      "firstName": "Juliana",
+      "lastName": "Santana",
+      "email": "julianasantana@email.com.br",
+      "phone": "+55 65 9234-56780"
+    },
+    {
+      "id": "17",
+      "firstName": "Eduardo",
+      "lastName": "Monteiro",
+      "email": "eduardomonteiro@email.com.br",
+      "phone": "+55 66 9345-67893"
+    },
+    {
+      "id": "18",
+      "firstName": "Larissa",
+      "lastName": "Ribeiro",
+      "email": "larissaribeiro@email.com.br",
+      "phone": "+55 67 9876-54323"
+    },
+    {
+      "id": "19",
+      "firstName": "Marcelo",
+      "lastName": "Teixeira",
+      "email": "marceloteixeira@email.com.br",
+      "phone": "+55 68 9123-45670"
+    },
+    {
+      "id": "20",
+      "firstName": "Tatiane",
+      "lastName": "Araújo",
+      "email": "tatianearaujo@email.com.br",
+      "phone": "+55 69 9987-65434"
+    },
+    {
+      "id": "21",
+      "firstName": "André",
+      "lastName": "Nascimento",
+      "email": "andrenascimento@email.com.br",
+      "phone": "+55 82 9345-67894"
+    },
+    {
+      "id": "22",
+      "firstName": "Vanessa",
+      "lastName": "Lima",
+      "email": "vanessalima@email.com.br",
+      "phone": "+55 83 9765-43212"
+    },
+    {
+      "id": "23",
+      "firstName": "Bruno",
+      "lastName": "Vieira",
+      "email": "brunovieira@email.com.br",
+      "phone": "+55 84 9456-78903"
+    },
+    {
+      "id": "24",
+      "firstName": "Débora",
+      "lastName": "Cunha",
+      "email": "deboracunha@email.com.br",
+      "phone": "+55 86 9234-56781"
+    },
+    {
+      "id": "25",
+      "firstName": "Gustavo",
+      "lastName": "Batista",
+      "email": "gustavobatista@email.com.br",
+      "phone": "+55 87 9345-67895"
+    },
+    {
+      "id": "26",
+      "firstName": "Isabela",
+      "lastName": "Campos",
+      "email": "isabelacampos@email.com.br",
+      "phone": "+55 88 9876-54324"
+    },
+    {
+      "id": "27",
+      "firstName": "Leonardo",
+      "lastName": "Rezende",
+      "email": "leonardorezende@email.com.br",
+      "phone": "+55 89 9123-45671"
+    },
+    {
+      "id": "28",
+      "firstName": "Paula",
+      "lastName": "Barros",
+      "email": "paulabarros@email.com.br",
+      "phone": "+55 92 9987-65435"
+    },
+    {
+      "id": "29",
+      "firstName": "Ricardo",
+      "lastName": "Moraes",
+      "email": "ricardomoraes@email.com.br",
+      "phone": "+55 93 9345-67896"
+    },
+    {
+      "id": "30",
+      "firstName": "Sabrina",
+      "lastName": "Peixoto",
+      "email": "sabrinapeixoto@email.com.br",
+      "phone": "+55 94 9765-43213"
+    },
+    {
+      "id": "31",
+      "firstName": "Antônio",
+      "lastName": "Figueiredo",
+      "email": "antoniofigueiredo@email.com.br",
+      "phone": "+55 96 9456-78904"
+    },
+    {
+      "id": "32",
+      "firstName": "Renata",
+      "lastName": "Correia",
+      "email": "renatacorreia@email.com.br",
+      "phone": "+55 97 9234-56782"
+    },
+    {
+      "id": "33",
+      "firstName": "Diego",
+      "lastName": "Machado",
+      "email": "diegomachado@email.com.br",
+      "phone": "+55 98 9345-67897"
+    },
+    {
+      "id": "34",
+      "firstName": "Priscila",
+      "lastName": "Ramos",
+      "email": "priscilaramos@email.com.br",
+      "phone": "+55 99 9876-54325"
+    },
+    {
+      "id": "35",
+      "firstName": "Alexandre",
+      "lastName": "Pinto",
+      "email": "alexandrepinto@email.com.br",
+      "phone": "+55 12 9123-45672"
+    },
+    {
+      "id": "36",
+      "firstName": "Simone",
+      "lastName": "Cardoso",
+      "email": "simonecardoso@email.com.br",
+      "phone": "+55 13 9987-65436"
+    },
+    {
+      "id": "37",
+      "firstName": "Maurício",
+      "lastName": "Sales",
+      "email": "mauriciosales@email.com.br",
+      "phone": "+55 14 9345-67898"
+    },
+    {
+      "id": "38",
+      "firstName": "Elaine",
+      "lastName": "Pacheco",
+      "email": "elainepacheco@email.com.br",
+      "phone": "+55 15 9765-43214"
+    },
+    {
+      "id": "39",
+      "firstName": "Pedro",
+      "lastName": "Assis",
+      "email": "pedroassis@email.com.br",
+      "phone": "+55 16 9456-78905"
+    },
+    {
+      "id": "40",
+      "firstName": "Michele",
+      "lastName": "Tavares",
+      "email": "micheletavares@email.com.br",
+      "phone": "+55 17 9234-56783"
+    },
+    {
+      "id": "41",
+      "firstName": "Cláudio",
+      "lastName": "Fonseca",
+      "email": "claudiofonseca@email.com.br",
+      "phone": "+55 18 9345-67899"
+    },
+    {
+      "id": "42",
+      "firstName": "Adriana",
+      "lastName": "Borges",
+      "email": "adrianaborges@email.com.br",
+      "phone": "+55 19 1999-99999"
+    },
+    {
+      "id": "43",
+      "firstName": "Fábio",
+      "lastName": "Alvarenga",
+      "email": "fabioalvarenga@email.com.br",
+      "phone": "+55 19 9765-43215"
+    },
+    {
+      "id": "44",
+      "firstName": "Cristina",
+      "lastName": "Moura",
+      "email": "cristinamoura@email.com.br",
+      "phone": "+55 21 9456-78906"
+    },
+    {
+      "id": "45",
+      "firstName": "Henrique",
+      "lastName": "Prado",
+      "email": "henriqueprado@email.com.br",
+      "phone": "+55 22 9234-56784"
+    },
+    {
+      "id": "46",
+      "firstName": "Letícia",
+      "lastName": "Neves",
+      "email": "leticianeves@email.com.br",
+      "phone": "+55 23 9345-67900"
+    },
+    {
+      "firstName": "Sérgio",
+      "lastName": "Amaral",
+      "email": "POOP@email.com.br",
+      "phone": "+55 24 9876-54326",
+      "id": "47"
+    },
+    {
+      "id": "48",
+      "firstName": "Monique",
+      "lastName": "Farias",
+      "email": "moniquefarias@email.com.br",
+      "phone": "+55 25 9123-45673"
+    },
+    {
+      "id": "49",
+      "firstName": "Clara",
+      "lastName": "Soares",
+      "email": "clarasoares@email.com.br",
+      "phone": "+55 26 9987-65437"
+    },
+    {
+      "id": "50",
+      "firstName": "Márcia",
+      "lastName": "Guimarães",
+      "email": "marciaguimaraes@email.com.br",
+      "phone": "+55 27 9345-67901"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
