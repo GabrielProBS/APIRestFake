@@ -1,46 +1,11 @@
 {
   "people": [
     {
-      "id": "1",
       "firstName": "Gabriel",
       "lastName": "Rodrigues",
       "email": "gabrielrodrigues@email.com.br",
-      "phone": "+55 12 3456-78901"
-    },
-    {
-      "id": "7",
-      "firstName": "João",
-      "lastName": "Pereira",
-      "email": "joaopereira@email.com.br",
-      "phone": "+55 61 9456-78901"
-    },
-    {
-      "id": "8",
-      "firstName": "Camila",
-      "lastName": "Mendes",
-      "email": "camilamendes@email.com.br",
-      "phone": "+55 71 9234-56789"
-    },
-    {
-      "id": "9",
-      "firstName": "Thiago",
-      "lastName": "Martins",
-      "email": "thiagomartins@email.com.br",
-      "phone": "+55 81 9345-67891"
-    },
-    {
-      "id": "10",
-      "firstName": "Patrícia",
-      "lastName": "Ferreira",
-      "email": "patriciaferreira@email.com.br",
-      "phone": "+55 91 9876-54322"
-    },
-    {
-      "id": "11",
-      "firstName": "Rodrigo",
-      "lastName": "Gomes",
-      "email": "rodrigogomes@email.com.br",
-      "phone": "+55 85 9123-45679"
+      "phone": "+55 12 3456-78901",
+      "id": "1"
     },
     {
       "id": "12",
@@ -286,20 +251,6 @@
       "lastName": "Neves",
       "email": "leticianeves@email.com.br",
       "phone": "+55 23 9345-67900"
-    },
-    {
-      "firstName": "Sérgio",
-      "lastName": "Amaral",
-      "email": "POOP@email.com.br",
-      "phone": "+55 24 9876-54326",
-      "id": "47"
-    },
-    {
-      "id": "48",
-      "firstName": "Monique",
-      "lastName": "Farias",
-      "email": "moniquefarias@email.com.br",
-      "phone": "+55 25 9123-45673"
     },
     {
       "id": "49",

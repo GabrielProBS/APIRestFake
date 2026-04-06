@@ -41,4 +41,14 @@ export default StyleSheet.create({
         fontSize: 14
     },
 
+    searchInput: {
+        borderWidth: 1,
+        borderColor: "#ccc",
+        borderRadius: 8,
+        padding: 10,
+        marginBottom: 12,
+        backgroundColor: "#fff",
+        fontSize: 14,
+    },
+
 });
